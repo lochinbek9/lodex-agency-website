@@ -1,0 +1,95 @@
+
+*{box-sizing:border-box}
+:root{
+    --bg: #0b0f17;
+    --card: #121826;
+    --muted: #8a94a7;
+    --text: #e5ecff;
+    --brand: #5b8cff;
+    --brand-2:#7af0e3;
+    --border: #1f2a44;
+    --maxw: 1100px;
+    --radius: 18px;
+    --shadow: 0 10px 30px rgba(0,0,0,.35);
+  }
+html{scroll-behavior:smooth}
+body{
+    margin:0;
+    font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+    background:linear-gradient(180deg,#0b0f17 0%, #0d1424 100%);color:var(--text)}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.container{max-width:var(--maxw);margin-inline:auto;padding-inline:20px}
+/* Header */
+header{position:sticky;top:0;z-index:50;background:rgba(11,15,23,.7);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
+.nav{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    height:64px;
+}
+.brand{display:flex;gap:10px;align-items:center;font-weight:800;letter-spacing:.3px}
+.brand__logo{width:32px;height:32px;border-radius:9px;background: linear-gradient(135deg,var(--brand),var(--brand-2));box-shadow:0 0 0 3px rgba(91,140,255,.15)}
+nav ul{display:flex;gap:20px;align-items: center; list-style:none;margin:0;padding:0}
+nav a{padding:10px 12px;border-radius:12px;color:var(--muted)}
+nav a.active, nav a:hover{color:var(--text);background:rgba(123, 240, 227, 0.07)}
+.cta{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#0b1324;padding:10px 14px;border-radius:12px;font-weight:700}
+.menu-btn{display:none;background:none;border:1px solid var(--border);color:var(--text);padding:8px 12px;border-radius:12px}
+
+/* Hero */
+.hero{padding:72px 0 40px;position:relative;overflow:hidden}
+.hero__grid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid var(--border);border-radius:999px;color:var(--muted);font-size:12px}
+h1{font-size:46px;line-height:1.05;margin:14px 0}
+.lead{color:#c4d0ee;max-width:680px;font-size:18px}
+.hero__card{background:radial-gradient(1200px 500px at 70% 10%,rgba(123,240,227,.08),transparent),var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+.badges{display:flex;gap:12px;margin-top:24px;flex-wrap:wrap}
+.badge{border:1px solid var(--border);padding:8px 12px;border-radius:12px;color:var(--muted);font-size:12px}
+.hero__actions{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap}
+
+/* Sections */
+section{padding:80px 0;border-top:1px solid var(--border)}
+.section__head{display:flex;align-items:end;justify-content:space-between;margin-bottom:28px;gap:16px}
+.section__title{font-size:28px;margin:0}
+.muted{color:var(--muted)}
+
+/* Services */
+.grid{display:grid;gap:18px}
+.grid.cols-3{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--card);border:1px solid var(--border);padding:18px;border-radius:var(--radius);box-shadow:var(--shadow)}
+.card h3{margin:8px 0 6px}
+
+/* Work */
+.work{grid-template-columns:repeat(3,1fr)}
+.work .item{position:relative;overflow:hidden;border-radius:16px;border:1px solid var(--border)}
+.work .meta{position:absolute;left:10px;bottom:10px;background:rgba(14,18,30,.8);backdrop-filter:blur(6px);padding:8px 10px;border-radius:10px;font-size:12px}
+
+/* Testimonials */
+.quotes{grid-template-columns:repeat(3,1fr)}
+blockquote{margin:0}
+
+/* Pricing */
+.pricing{grid-template-columns:repeat(3,1fr)}
+.price{font-size:34px;font-weight:800}
+.btn{display:inline-flex;justify-content:center;width:100%;padding:10px 12px;margin-top:12px;border-radius:12px;border:1px solid var(--border);background:#0f1728;color:var(--text)}
+.btn.primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#0b1324;font-weight:800}
+
+/* Contact */
+form{display:grid;gap:12px}
+input, textarea{background:#0f1728;border:1px solid var(--border);border-radius:12px;padding:12px;color:var(--text)}
+textarea{min-height:120px}
+
+/* Footer */
+footer{padding:36px 0;border-top:1px solid var(--border);color:var(--muted)}
+
+/* Utilities */
+.hide{display:none}
+
+/* Responsive */
+@media (max-width: 960px){
+  .hero__grid{grid-template-columns:1fr}
+  nav ul{display:none}
+  .menu-btn{display:inline-flex}
+  .grid.cols-3,.work,.quotes,.pricing{grid-template-columns:1fr}
+  h1{font-size:38px}
+}

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lodex Digital — Creative Agency</title>
+  <meta name="description" content="Modern creative agency landing page template. Responsive, accessible, and fast."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/main.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <a href="#home" class="brand">
+        <span>Lodex Digital</span>
+      </a>
+      <nav aria-label="Main">
+        <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileNav">Menu</button>
+        <ul id="desktopNav">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="cta" href="#contact">Get a Quote →</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container">
+      <ul id="mobileNav" class="hide" aria-label="Mobile">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="home" class="hero">
+    <div class="container hero__grid">
+      <div>
+        <span class="pill">✨ Web • UI/UX • Performance</span>
+        <h1>We build fast, beautiful websites that convert.</h1>
+        <p class="lead">From landing pages to complex dashboards — we design, develop, and ship pixel‑perfect, SEO‑friendly web apps. Get a free audit in 24 hours.</p>
+        <div class="badges">
+          <span class="badge">95+ Lighthouse</span>
+          <span class="badge">Next.js / React</span>
+          <span class="badge">Stripe • Payme • Click</span>
+        </div>
+        <div class="hero__actions">
+          <a class="cta" href="#contact">Start a Project</a>
+          <a class="badge" href="#work">See our work ↓</a>
+        </div>
+      </div>
+      <div class="hero__card">
+        <img src="https://images.unsplash.com/photo-1552581234-26160f608093?q=80&w=1200&auto=format&fit=crop" alt="Mockup of a dashboard" />
+      </div>
+    </div>
+  </main>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="section__title">Services</h2>
+        <p class="muted">Everything you need to launch and scale.</p>
+      </div>
+      <div class="grid cols-3">
+        <article class="card">
+          <h3>Landing Pages</h3>
+          <p class="muted">High‑converting, responsive pages with analytics and A/B testing setup.</p>
+        </article>
+        <article class="card">
+          <h3>Web Apps</h3>
+          <p class="muted">React/Next.js SPAs with authentication, payments, and dashboards.</p>
+        </article>
+        <article class="card">
+          <h3>E‑commerce</h3>
+          <p class="muted">Product catalog, cart, checkout with Stripe / Payme / Click (test mode).</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work -->
+  <section id="work">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="section__title">Selected Work</h2>
+        <p class="muted">Showcase real projects with live links & GitHub.</p>
+      </div>
+      <div class="grid work">
+        <!-- Replace images & links with your own -->
+        <a class="item" href="#" aria-label="Project 1">
+          <img src="https://images.unsplash.com/photo-1543286386-2e659306cd6c?q=80&w=1200&auto=format&fit=crop" alt="Project screenshot"/>
+          <span class="meta">Movie Finder • React + TMDB</span>
+        </a>
+        <a class="item" href="#" aria-label="Project 2">
+          <img src="https://images.unsplash.com/photo-1556157382-97eda2d62296?q=80&w=1200&auto=format&fit=crop" alt="Project screenshot"/>
+          <span class="meta">Book Store • MERN + Stripe</span>
+        </a>
+        <a class="item" href="#" aria-label="Project 3">
+          <img src="https://images.unsplash.com/photo-1472289065668-ce650ac443d2?q=80&w=1200&auto=format&fit=crop" alt="Project screenshot"/>
+          <span class="meta">Sales Analytics • Dashboard</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="section__title">What clients say</h2>
+        <p class="muted">Social proof boosts conversion.</p>
+      </div>
+      <div class="grid quotes">
+        <article class="card">
+          <blockquote>“Nova delivered above expectations. Lighthouse 98, shipped in 10 days.”</blockquote>
+          <p class="muted">— A. Karimov, Startup Founder</p>
+        </article>
+        <article class="card">
+          <blockquote>“Clean codebase and perfect communication. We’ll work again.”</blockquote>
+          <p class="muted">— D. Lee, Product Manager</p>
+        </article>
+        <article class="card">
+          <blockquote>“Checkout + Payme integration worked flawlessly in test mode.”</blockquote>
+          <p class="muted">— M. Usmon, E‑commerce</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="section__title">Pricing</h2>
+        <p class="muted">Transparent packages. Custom quotes available.</p>
+      </div>
+      <div class="grid pricing">
+        <article class="card">
+          <h3>Starter</h3>
+          <p class="muted">Single landing page</p>
+          <p class="price">$299</p>
+          <ul class="muted">
+            <li>Responsive + SEO basics</li>
+            <li>Form integration</li>
+            <li>1 revision</li>
+          </ul>
+          <a href="#contact" class="btn">Choose Starter</a>
+        </article>
+        <article class="card" style="border:2px solid var(--brand);">
+          <h3>Pro</h3>
+          <p class="muted">Multi‑section site</p>
+          <p class="price">$699</p>
+          <ul class="muted">
+            <li>Blog or Portfolio</li>
+            <li>Basic CMS / Markdown</li>
+            <li>3 revisions</li>
+          </ul>
+          <a href="#contact" class="btn primary">Choose Pro</a>
+        </article>
+        <article class="card">
+          <h3>Business</h3>
+          <p class="muted">Custom web app</p>
+          <p class="price">$1299+</p>
+          <ul class="muted">
+            <li>Auth, payments</li>
+            <li>Analytics & Performance</li>
+            <li>Priority support</li>
+          </ul>
+          <a href="#contact" class="btn">Contact Sales</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="section__title">Contact</h2>
+        <p class="muted">Get a free project estimate within 24 hours.</p>
+      </div>
+      <div class="grid cols-3" style="grid-template-columns:1.2fr .8fr;">
+        <form id="contactForm" class="card" novalidate>
+          <input name="name" placeholder="Your name" required />
+          <input name="email" type="email" placeholder="Email" required />
+          <textarea name="message" placeholder="Tell us about your project" required></textarea>
+          <button class="btn primary" type="submit">Send message</button>
+          <p id="formMsg" class="muted" role="status" aria-live="polite"></p>
+          <!-- Optional: integrate EmailJS or your API endpoint here -->
+        </form>
+        <aside class="card">
+          <h3>Quick links</h3>
+          <p class="muted">Replace with your real profiles:</p>
+          <p><a href="#">Upwork Profile →</a></p>
+          <p><a href="#">Fiverr Gigs →</a></p>
+          <p><a href="#">GitHub Repos →</a></p>
+          <p><a href="#">Telegram →</a></p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;">
+      <p>© <span id="year"></span> Nova Digital. All rights reserved.</p>
+      <p class="muted">Tashkent • Remote</p>
+    </div>
+  </footer>
+  <script src="./js/main.js"></script>
+</body>
+</html>
